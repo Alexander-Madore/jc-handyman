@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JC Handyman Services | Reliable Home Repairs</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navigation -->
+    <header>
+        <div class="container-wide">
+            <h1>JC Handyman Services</h1>
+            <p>Professional Home Repair & Maintenance</p>
+        </div>
+    </header>
+
+    <!-- Top Hero Section (Image 1) -->
+    <section class="hero" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('images/image1.png');">
+        <div class="hero-content">
+            <h2>Your Local Repair Expert</h2>
+            <p>No job too big or too small. Quality work guaranteed.</p>
+            <!-- Hidden Phone Link: Displays text, but dials his phone number on tap -->
+            <a href="tel:207-593-6514" class="btn call-btn">Call Me For A Quote</a>
+        </div>
+    </section>
+
+    <!-- Central Banner Graphic Section (Image 2) -->
+    <section class="central-banner">
+        <div class="container-wide">
+            <img src="images/image2.png" alt="JC Handyman Services Showcase" class="banner-img">
+        </div>
+    </section>
+
+    <!-- Gallery / Featured Services Section (Image 3) -->
+    <section class="services">
+        <div class="container">
+            <h2>Our Services</h2>
+            <div class="gallery">
+                <div class="gallery-item">
+                    <img src="images/image3.png" alt="Handyman Work Sample">
+                    <h3>Quality Craftsmanship & Professional Execution</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form Section (Free Email Submission via FormSubmit) -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2>Contact Us / Request a Quote</h2>
+            
+            <!-- Configured directly to your friend's business email -->
+            <form action="https://formsubmit.co/jchandymanservicesme@gmail.com" method="POST">
+                
+                <!-- Anti-Spam Honeypot Field -->
+                <input type="text" name="_honey" style="display:none">
+                
+                <!-- Disables the Captcha redirect page for a clean user experience -->
+                <input type="hidden" name="_captcha" value="false">
+
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Project Details / Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 JC Handyman Services. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

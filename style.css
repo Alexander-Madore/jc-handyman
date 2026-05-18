@@ -1,0 +1,157 @@
+:root {
+    --primary: #1e3a8a;
+    --secondary: #f59e0b;
+    --dark: #1f2937;
+    --light: #f3f4f6;
+}
+
+body {
+    font-family: sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: auto;
+    padding: 20px 0;
+}
+
+.container-wide {
+    width: 100%;
+    margin: 0;
+}
+
+header {
+    background-color: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+header h1 { margin: 0; font-size: 2.5rem; }
+
+.hero {
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 120px 20px;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--secondary);
+    color: var(--dark);
+    padding: 14px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.2rem;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: background 0.2s ease;
+}
+
+.btn:hover {
+    background: #e08e06;
+}
+
+.central-banner {
+    width: 100%;
+    background-color: #ffffff;
+}
+
+.banner-img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.services {
+    background-color: #ffffff;
+    padding: 40px 0;
+}
+
+.gallery {
+    display: flex;
+    justify-content: center;
+}
+
+.gallery-item {
+    max-width: 600px;
+    background: var(--light);
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    max-height: 400px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-item h3 {
+    padding: 15px;
+    margin: 0;
+}
+
+.contact-section {
+    background: var(--light);
+    padding: 60px 0;
+}
+
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 8px;
+    max-width: 600px;
+    margin: auto;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.form-group input, .form-group textarea {
+    width: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 1rem;
+}
+
+.submit-btn {
+    background: var(--primary);
+    color: white;
+    border: none;
+    padding: 14px 20px;
+    font-size: 1.1rem;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    font-weight: bold;
+}
+
+.submit-btn:hover { background: #111827; }
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: var(--dark);
+    color: white;
+}
